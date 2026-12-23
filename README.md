@@ -2,12 +2,6 @@
 
 A collection of practical examples and explanations demonstrating the powerful features introduced in Java 8. This repository is designed to help developers understand and apply Java 8 concepts efficiently in real-world Java applications.
 
-## Table of Contents
-
-- [Features Covered](#features-covered)
-- [Getting Started](#getting-started)
-- [Examples](#examples)
-- [Requirements](#requirements)
 ## Features Covered
 
 This project demonstrates the following Java 8 features:
